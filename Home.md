@@ -1,4 +1,4 @@
-# It is all about CISTICOLA
+# CISTICOLA
 
 ## Define Objective
 ## Identify Challenges
